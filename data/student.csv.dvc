@@ -1,0 +1,5 @@
+outs:
+- md5: 2d8e24b994bcff8cb4d4efad4bbbff1e
+  size: 62
+  hash: md5
+  path: student.csv
